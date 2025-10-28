@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Lê Duy Thắng</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="container nav-bar">
+            <a href="#" class="logo">Lê Duy Thắng</a>
+            <div class="nav-links">
+                <a href="#about">Giới thiệu</a>
+                <a href="#projects">Dự án</a>
+                <a href="#experience">Kinh nghiệm</a>
+                <a href="#contact">Liên hệ</a>
+            </div>
+            <button id="mobile-menu-button" class="mobile-menu-toggle">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="mobile-menu hidden">
+            <a href="#about">Giới thiệu</a>
+            <a href="#projects">Dự án</a>
+            <a href="#experience">Kinh nghiệm</a>
+            <a href="#contact">Liên hệ</a>
+        </div>
+    </header>
+
+    <main class="container main-content">
+
+        <section id="home" class="hero-section">
+            <div class="hero-text">
+                <h1>Xin chào, tôi là <span class="text-highlight">Lê Duy Thắng</span></h1>
+                <p class="subtitle">
+                    Sinh viên ngành Công nghệ Vật lý Điện tử và Tin học tại trường ĐH KHTN, ĐHQG-HCM.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Liên hệ với tôi</a>
+                    <a href="https://github.com/DuyThang221" target="_blank" class="btn btn-secondary">
+                        <ion-icon name="logo-github"></ion-icon>
+                        GitHub
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="Web.png" 
+                     alt="Ảnh đại diện Lê Duy Thắng" 
+                     class="avatar-img">
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2 class="section-title">Giới thiệu về tôi</h2>
+            <div class="card card-large">
+                <div class="about-item">
+                    <h3 class="subsection-title">Mục tiêu nghề nghiệp</h3>
+                    <p>
+                        Tôi mong muốn được tiếp cận môi trường làm việc chuyên nghiệp để hiểu rõ hơn cách vận hành thực tế của các hệ thống kỹ thuật và công nghệ...
+                    </p>
+                </div>
+                <div>
+                    <h3 class="subsection-title">Học vấn</h3>
+                    <div class="timeline-item-simple">
+                        <h4>Công nghệ Vật lý Điện tử và Tin học</h4>
+                        <p class="italic">Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM</p>
+                        <p class="text-muted">2022 - 2026</p>
+                        <p class="text-muted">GPA: 6.57</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="content-section">
+            <h2 class="section-title">Dự án nổi bật</h2>
+            <div id="project-list" class="project-grid">
+
+                <div class="project-card card">
+                    <h3 class="project-title">Hệ thống quản trị nội dung (CMS)</h3>
+                    <p>
+                        Phát triển Hệ thống CMS bằng C++ (OOP). Triển khai các tính năng đăng ký khóa học, quản lý sinh viên và xác thực người dùng.
+                    </p>
+                    <div class="tag-list">
+                        <span class="tag tag-indigo">C++</span>
+                        <span class="tag tag-indigo">OOP</span>
+                    </div>
+                    <a href="https://github.com/DuyThang221/CMS-OOP-Group-4" target="_blank" class="project-link">
+                        Xem trên GitHub <ion-icon name="arrow-forward-outline"></ion-icon>
+                    </a>
+                </div>
+
+                <div class="project-card card">
+                    <h3 class="project-title">Hệ thống nhận diện ngôn ngữ ký hiệu</h3>
+                    <p>
+                        Phát triển hệ thống nhận diện cử chỉ tay bằng Python. Áp dụng TensorFlow, Keras, Mediapipe để xử lý hình ảnh và huấn luyện mô hình.
+                    </p>
+                    <div class="tag-list">
+                        <span class="tag tag-green">Python</span>
+                        <span class="tag tag-green">TensorFlow</span>
+                        <span class="tag tag-green">Keras</span>
+                    </div>
+                </div>
+
+                <div class="project-card card">
+                    <h3 class="project-title">Hệ thống Đèn đường Tự Động</h3>
+                    <p>
+                        Thiết kế mạch điều khiển đèn đường tự động 12 giờ bằng IC 555, 7490, 74LS74, 4511. Hiển thị trạng thái trên LED 7 đoạn.
+                    </p>
+                    <div class="tag-list">
+                        <span class="tag tag-red">Mạch điện tử</span>
+                        <span class="tag tag-red">IC 555</span>
+                    </div>
+                </div>
+
+                <div id="poke-project" class="project-card card hidden">
+                    <h3 id="poke-name" class="project-title capitalize">Đang tải...</h3>
+                    <img id="poke-img" src="https://placehold.co/96x96/FAFAFA/E0E0E0?text=..." alt="Pokemon" class="poke-avatar">
+                    <p>
+                        Dự án demo gọi API từ <a href="https://pokeapi.co/" target="_blank" class="text-link">PokeAPI</a> để hiển thị thông tin.
+                    </p>
+                    <div class="tag-list">
+                        <span class="tag tag-yellow">JavaScript</span>
+                        <span class="tag tag-yellow">Fetch API</span>
+                        <span id="poke-type" class="tag capitalize"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="content-section">
+            <h2 class="section-title">Kinh nghiệm & Hoạt động</h2>
+            <div class="card card-large">
+                <div class="about-item">
+                    <h3 class="subsection-title">Kinh nghiệm làm việc</h3>
+                    <div class="timeline-item">
+                        <p class="text-muted">8/2022 - 6/2023</p>
+                        <h4>Gia sư dạy Online</h4>
+                        <p>Giảng dạy môn Vật lý và môn Toán cấp Cơ sở, cấp Phổ thông.</p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="subsection-title">Hoạt động</h3>
+                    <div class="timeline-item">
+                        <p class="text-muted">Từ 2022 đến nay</p>
+                        <h4>Cộng tác viên - Ngày hội Sinh viên và Doanh nghiệp</h4>
+                        <p>Hỗ trợ doanh nghiệp và sinh viên, tạo cầu nối, lan tỏa thông tin tuyển dụng...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section">
+            <h2 class="section-title">Liên hệ</h2>
+            <div class="card card-large text-center">
+                <p class="subtitle">
+                    Tôi luôn sẵn sàng trao đổi về các cơ hội nghề nghiệp và dự án mới.
+                </p>
+                <div class="contact-links">
+                    <a href="mailto:leduythang2010@gmail.com" class="contact-link">
+                        <ion-icon name="mail-outline"></ion-icon>
+                        leduythang2010@gmail.com
+                    </a>
+                    <div class="contact-link-static">
+                        <ion-icon name="call-outline"></ion-icon>
+                        (+84) 344 702 605
+                    </div>
+                    <div class="contact-link-static">
+                        <ion-icon name="location-outline"></ion-icon>
+                        Dĩ An, Bình Dương
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer-bottom">
+        <div class="container">
+            <p>&copy; 2025 Lê Duy Thắng. Trang web xây dựng với HTML, CSS & JS.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
